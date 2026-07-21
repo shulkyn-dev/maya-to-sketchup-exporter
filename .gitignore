@@ -1,0 +1,14 @@
+# Third-party SDK binaries - not ours to redistribute (see README > Setup)
+sdk/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Internal dev diary - personal, not for public consumption
+DEVLOG.md
+
+# Local export artifacts from testing
+*.skp
+test_cube.skp
+test_two_grouped_cubes.skp
